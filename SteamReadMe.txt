@@ -1,5 +1,7 @@
 [h1]Quasimorph Exit Without Save Command[/h1]
 
+
+[b]WARNING[/b]: Using console commands will disable achievements.
 [list]
 [*]Adds a [i]save[/i] command to save at any time.
 [*]Adds an [i]exit-no-save[/i] to exit the current game without saving.

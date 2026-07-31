@@ -2,6 +2,8 @@
 
 ![thumbnail icon](media/thumbnail.png)
 
+**WARNING**: Using console commands will disable achievements.
+
 * Adds a `save` command to save at any time.
 * Adds an `exit-no-save` to exit the current game without saving.
 * Adds a `reload-save` (alias is `rs`) to reload the current game without saving first. *
